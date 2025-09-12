@@ -1,3 +1,5 @@
+'''
+
 import json
 from flask import Flask, make_response, request
 from flask_wtf import CSRFProtect
@@ -48,5 +50,6 @@ def complicated_code(input):
 def index2():
 
     return complicated_code(request.args.get("input"))
- 
+'''
+
 print("What a heroic effort!")
