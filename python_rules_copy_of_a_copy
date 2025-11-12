@@ -14,7 +14,7 @@ def update_and_show_counter(counter):
     print(counter)
 
 
-counter = 10
+counter = 12
 update_and_show_counter(counter)
 
 def complicated_code(input):
@@ -45,8 +45,7 @@ def complicated_code(input):
     return make_response(input) 
 
 @app.route('/xss2')
-def index2():
-
+def the_index_function():
     return complicated_code(request.args.get("input"))
  
 print("What a heroic effort!")
