@@ -4,9 +4,11 @@ from flask_wtf import CSRFProtect
 from django.http import HttpResponseRedirect
 
 app = Flask(__name__)
+# Important for security
 csrf = CSRFProtect()
 csrf.init_app(app)  
 
+# Important to show the counter
 def update_and_show_counter(counter):
     counter += 1
 
